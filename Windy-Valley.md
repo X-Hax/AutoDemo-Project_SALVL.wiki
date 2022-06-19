@@ -4,7 +4,7 @@ Below is a list of all the files included for modifying the level for use with t
 
 ## Level Data
 Located in the Project's Levels folder: 
-> Levels/Windy Valley
+> stg02_windy
 
 You can find all of the sa1lvl for each act of the level. Please note these are not original to the AutoDemo. These were dumped from our compiled DLL for our mod. This had to be done as several adjustments to the levels UVs were done in code. 
 
@@ -13,7 +13,7 @@ You can find all of the sa1lvl for each act of the level. Please note these are 
 ## Level Textures
 Most of the levels PVM files require an additional *_AD at the end of the filename. This was done to alleviate potential issues with other mods being loaded at the same time. Make sure, if you are modifying the files, to add *_AD when testing with the mod in-game. 
 
-##### Example: WINDY01.PVM in the system folder should be renamed WINDY01_AD.PVM in your mod.
+##### Example: WINDY01.PVM in the project folder should be renamed WINDY01_AD.PVM in your mod.
 
 File | Description
 ------------ | -------------
@@ -24,10 +24,10 @@ WINDY_BACK.PVM | Act 1 Skybox
 WINDY_BACK2.PVM | Act 2 Skybox (Tornado)
 WINDY_BACK3.PVM | Act 3 Skybox
 OBJ_WINDY.PVM | Windy Valley Object textures
-Tornado.pvm | Used for the tornado in Act 1
+Tomado.pvm | Used for the tornado in Act 1
 Debris.pvm | Used for the big bridge in Act 1 and debris in Act 2
 
-##### Note: Tornado.pvm and Debris.pvm are unique to this mod, and they do not require an additional *_AD in their filename
+##### Note: Tomado.pvm and Debris.pvm are unique to this mod, and they do not require an additional *_AD in their filename
 
 ## Object & Camera Layouts
 All of the object & camera layouts have an additional *_AD in their filename like the textures do. This is for the same reason as stated above. 
@@ -66,7 +66,7 @@ If you want to edit the Palette Light files, a tool created by PkR (PiKeyAr) can
 Below is the object list as it is found in the mod and this project repository. For more in-depth information on each object, check out the [Windy Valley Objects](Objects-in-Windy-Valley) page. Alternatively, you can click on the object name below to be taken directly to its entry on the Objects page.
 
 The sa1mdl files for these objects can be found in: 
-> Objects/Levels/Windy Valley/ 
+> stg02_windy/common/models
 
 Most of the sa1mdl files are directly from the AutoDemo, but a handful are from the compiled DLL. This is due to them being custom created (BRPOLE, WGEAR, WBOLT, etc) or because they had in-code fixes to their models (DOME assets).
 
